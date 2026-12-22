@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="JavaScript Studio - An interactive experience showcasing JavaScript features.">
+    <title>JavaScript Studio | Interactive Experience</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#home" class="logo">
+            <span class="logo-icon">JS</span>
+            <span>JavaScript<span class="logo-highlight">Studio</span></span>
+        </a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#greeting-section">Greeting</a>
+            <a href="#calculator-section">Calculator</a>
+        </nav>
+
+        <a href="#features" class="nav-button">Explore Studio ↗</a>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <span class="eyebrow">✦ EXPLORE THE POWER OF JAVASCRIPT</span>
+
+                <h1>
+                    Make the web<br>
+                    <span>come alive.</span>
+                </h1>
+
+                <p>
+                    Discover interactive experiences, dynamic greetings
+                    and smart calculations — all brought together in one
+                    creative space.
+                </p>
+
+                <a href="#features" class="primary-button">
+                    Explore Features <span>→</span>
+                </a>
+
+                <div class="hero-note">
+                    <span class="online-dot"></span>
+                    Interactive experience is ready
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-orbit orbit-one"></div>
+                <div class="visual-orbit orbit-two"></div>
+
+                <div class="hero-center">
+                    <span class="hero-symbol">JS</span>
+                    <span class="hero-symbol-caption">CREATIVE CODE</span>
+                </div>
+
+                <div class="floating-card floating-card-one">
+                    <span>⚡</span> Interactive
+                </div>
+
+                <div class="floating-card floating-card-two">
+                    <span>✦</span> Dynamic
+                </div>
+
+                <div class="floating-card floating-card-three">
+                    <span>◎</span> Responsive
+                </div>
+            </div>
+
+        </section>
+
+        <!-- FEATURES INTRODUCTION -->
+        <section class="section-heading" id="features">
+            <span class="eyebrow">WHAT YOU CAN EXPLORE</span>
+            <h2>Small interactions.<br><span>Big possibilities.</span></h2>
+            <p>Explore three interactive JavaScript experiences.</p>
+        </section>
+
+        <!-- FEATURE ONE: SUCCESS ANIMATION -->
+        <section class="feature-card success-card" id="success-section">
+
+            <div class="feature-info">
+                <span class="feature-number">01 / INTERACTION</span>
+                <h2>See JavaScript<br>in action.</h2>
+                <p>
+                    Experience a loading animation that transforms into
+                    a success celebration when you activate it.
+                </p>
+
+                <button class="action-button success-button" id="alertButton">
+                    Test Interaction <span>→</span>
+                </button>
+            </div>
+
+            <div class="success-display" id="successDisplay">
+                <div class="success-ring" id="successRing">
+                    <div class="success-inner">
+                        <span class="eagle" id="eagle">🦅</span>
+                        <span class="success-check" id="successCheck">✓</span>
+                    </div>
+                </div>
+
+                <h3 id="successTitle">READY TO TEST?</h3>
+                <p id="successDescription">Click the button to begin.</p>
+            </div>
+
+        </section>
+
+        <!-- FEATURE TWO: SMART GREETING -->
+        <section class="feature-card greeting-card" id="greeting-section">
+
+            <div class="greeting-content">
+                <span class="feature-number">02 / PERSONALISATION</span>
+                <span class="greeting-sparkle">✦ ✧ ✦</span>
+
+                <h2 id="greeting">A little positivity<br>goes a long way.</h2>
+
+                <p id="greetingDescription">
+                    Click below to discover a fresh greeting every time.
+                </p>
+
+                <button class="action-button greeting-button" id="greetingButton">
+                    Generate Greeting <span>✦</span>
+                </button>
+            </div>
+
+            <div class="greeting-decoration">
+                <div class="sun-circle">
+                    <span>☀</span>
+                </div>
+                <div class="decoration-star star-one">✦</div>
+                <div class="decoration-star star-two">✧</div>
+                <div class="decoration-star star-three">✦</div>
+            </div>
+
+        </section>
+
+        <!-- FEATURE THREE: CALCULATOR -->
+        <section class="calculator-section" id="calculator-section">
+
+            <div class="section-heading calculator-heading">
+                <span class="eyebrow">03 / SMART CALCULATIONS</span>
+                <h2>Numbers made <span>simple.</span></h2>
+                <p>A clean and easy calculator powered by JavaScript.</p>
+            </div>
+
+            <div class="calculator-card">
+
+                <div class="calculator-top">
+                    <div>
+                        <span class="calculator-label">SMART CALCULATOR</span>
+                        <h3>Let's calculate.</h3>
+                    </div>
+                    <span class="calculator-icon">÷</span>
+                </div>
+
+                <div class="input-group">
+                    <label for="num1">First number</label>
+                    <input type="number" id="num1" placeholder="Enter first number">
+                </div>
+
+                <div class="input-group">
+                    <label for="num2">Second number</label>
+                    <input type="number" id="num2" placeholder="Enter second number">
+                </div>
+
+                <div class="calculator-buttons">
+                    <button data-operation="add">+</button>
+                    <button data-operation="subtract">−</button>
+                    <button data-operation="multiply">×</button>
+                    <button data-operation="divide">÷</button>
+                </div>
+
+                <div class="result-box">
+                    <span>YOUR RESULT</span>
+                    <h2 id="result">0</h2>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <section class="closing-banner">
+            <span>✦</span>
+            <h2>Ideas become experiences<br>with JavaScript.</h2>
+            <p>Experiment. Interact. Discover.</p>
+            <a href="#home">Back to top ↑</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>JavaScript Studio <span>·</span> An Interactive Web Experience</p>
+        <p>Designed with HTML, CSS & JavaScript</p>
+    </footer>
+
+    <div class="toast" id="toast">
+        <span class="toast-icon">✦</span>
+        <span id="toastMessage">Success!</span>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
